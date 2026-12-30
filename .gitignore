@@ -1,0 +1,45 @@
+
+# Environment variables and secrets
+.env
+.env.*
+backend/.env
+frontend/.env
+!.env.example
+
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Testing and coverage
+.coverage
+htmlcov/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Frontend dependencies and builds
+node_modules/
+dist/
+build/
+
+# Temporary files
+*.tmp
