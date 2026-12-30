@@ -245,11 +245,23 @@ See [docs/SETUP_GUIDE.md](docs/SETUP_GUIDE.md#6-common-troubleshooting).
 
 ## 19. Screenshots
 
-_Add dashboard screenshots in `docs/screenshots/` after final visual capture:_
-- Login Page
-- Overview Dashboard
-- Applications & API Key Management
-- Log Explorer (Real-Time WebSocket Stream & Upload Modal)
-- Anomaly Detection
-- AI Root-Cause Analysis
-- Settings Page
+### 1. Login Page
+![TraceMind AI Login](docs/screenshots/login.png)
+
+### 2. Overview Dashboard
+![Overview Dashboard](docs/screenshots/overview.png)
+
+### 3. Applications & API Key Management
+![Applications](docs/screenshots/applications.png)
+
+### 4. Log Explorer — Real-Time Monitoring
+![Log Explorer](docs/screenshots/log-explorer.png)
+
+### 5. Anomaly Detection
+![Anomaly Detection](docs/screenshots/anomalies.png)
+
+### 6. AI Root-Cause Analysis
+![AI Root-Cause Analysis](docs/screenshots/ai-analysis.png)
+
+### 7. Settings
+![Settings](docs/screenshots/settings.png)
