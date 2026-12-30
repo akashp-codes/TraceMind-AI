@@ -8,15 +8,15 @@
 
 TraceMind AI is a full-stack log intelligence platform that allows developers and operations teams to register applications, ingest logs via API or file upload, stream logs in real time over WebSockets, detect anomalies with machine learning, and investigate root causes using a locally running LLM (`llama3.2:3b` via Ollama).
 
-Completed within the **8-day roadmap**:
-- **Day 1:** Backend foundation (FastAPI, PostgreSQL, SQLAlchemy, Alembic)
-- **Day 2:** Log ingestion engine & multi-format parser (TXT/LOG/CSV/JSON/JSONL/NDJSON)
-- **Day 3:** Machine learning anomaly detection & TF-IDF error grouping
-- **Day 4:** AI root-cause analysis using local Ollama (`llama3.2:3b`)
-- **Day 5:** React 19 dashboard (Overview, Applications, Log Explorer, Anomalies, AI Analysis)
-- **Day 6:** Real-time WebSocket log streaming & anomaly notifications
-- **Day 7:** Testing, bug fixing, security hardening, and reliability
-- **Day 8:** Admin/account UI, Settings page, API key lifecycle hardening, documentation, and GitHub preparation
+Completed within the **15-day roadmap**:
+- **Day 1-2:** Backend foundation (FastAPI, PostgreSQL, SQLAlchemy, Alembic)
+- **Day 2-3:** Log ingestion engine & multi-format parser (TXT/LOG/CSV/JSON/JSONL/NDJSON)
+- **Day 3-4:** Machine learning anomaly detection & TF-IDF error grouping
+- **Day 4-6:** AI root-cause analysis using local Ollama (`llama3.2:3b`)
+- **Day 6-8:** React 19 dashboard (Overview, Applications, Log Explorer, Anomalies, AI Analysis)
+- **Day 8-9:** Real-time WebSocket log streaming & anomaly notifications
+- **Day 9-12:** Testing, bug fixing, security hardening, and reliability
+- **Day 12-15:** Admin/account UI, Settings page, API key lifecycle hardening, documentation, and GitHub preparation
 
 ## 2. Problem Statement
 
